@@ -9,8 +9,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-C++   6 mins                █████████████████████████   99.99 %
-C/C   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
