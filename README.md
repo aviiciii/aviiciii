@@ -9,7 +9,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+C++     1 hr 57 mins          ████████████████▓░░░░░░░░   67.25 %
+C/C     35 mins               █████░░░░░░░░░░░░░░░░░░░░   20.09 %
+Other   20 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.48 %
+CMake   2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.17 %
 ```
 
 <!--END_SECTION:waka-->
